@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230">
+  <rect width="1200" height="230" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+  <g stroke="#0d9488" stroke-opacity="0.18" stroke-width="2" fill="none">
+    <path d="M760 190 C 840 120, 900 200, 980 130 S 1120 90, 1170 40"/>
+    <path d="M760 205 C 850 140, 910 215, 990 150 S 1125 110, 1175 65"/>
+  </g>
+  <g fill="#0d9488" fill-opacity="0.55">
+    <circle cx="980" cy="130" r="5"/><circle cx="1170" cy="40" r="5"/><circle cx="860" cy="150" r="4"/>
+  </g>
+  <rect x="60" y="62" width="6" height="104" rx="3" fill="#0d9488"/>
+  <text x="90" y="108" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#0f172a">Poorav Rastogi</text>
+  <text x="92" y="146" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#475569">Final year B.Tech IT at JIIT Noida  ·  Ex-Software Developer Intern at Nxt Interactive</text>
+  <text x="92" y="178" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#0d9488">Backend systems  ·  reliable event processing  ·  scientific Python open source</text>
+</svg>
