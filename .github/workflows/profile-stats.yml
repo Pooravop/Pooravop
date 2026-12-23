@@ -1,0 +1,37 @@
+name: Profile stats
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: main
+      - uses: actions/checkout@v4
+        with:
+          ref: output
+          path: output
+      - run: python3 main/scripts/live_stats.py output
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if anything changed
+        working-directory: output
+        run: |
+          git config user.name "Poorav Rastogi"
+          git config user.email "pooravrastogi1650@gmail.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh profile images"
+          git push
