@@ -33,5 +33,5 @@ jobs:
           git config user.email "pooravrastogi1650@gmail.com"
           git add -A
           git diff --cached --quiet && exit 0
-          git commit -m "Refresh profile images"
+          git commit -m "Refresh profile images and pull request list"
           git push

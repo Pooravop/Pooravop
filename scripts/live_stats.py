@@ -2,7 +2,8 @@
 
   GH_TOKEN=... python3 scripts/live_stats.py out
 
-Only merged PRs in other people's public repos count.
+Only merged PRs in other people's public repos count. The full list, open ones
+included, goes to prs.json, which https://pooravop.github.io reads.
 """
 import json
 import os
@@ -49,7 +50,7 @@ def api(url, data=None):
 
 
 def fetch():
-    q = f"is:pr is:merged is:public author:{USER} " + " ".join(f"-user:{o}" for o in SKIP_OWNERS)
+    q = f"is:pr is:public author:{USER} " + " ".join(f"-user:{o}" for o in SKIP_OWNERS)
     prs, page = [], 1
     while True:
         r = api("https://api.github.com/search/issues?per_page=100&page=%d&q=%s" % (page, urllib.parse.quote(q)))
@@ -57,11 +58,20 @@ def fetch():
         if len(prs) >= r["total_count"] or not r["items"]:
             break
         page += 1
-    repos = Counter(p["repository_url"].split("/repos/")[1] for p in prs)
+    prs = [{
+        "repo": p["repository_url"].split("/repos/")[1],
+        "number": p["number"],
+        "title": p["title"],
+        "state": "merged" if p["pull_request"]["merged_at"] else p["state"],
+        "created": p["created_at"],
+        "merged": p["pull_request"]["merged_at"],
+    } for p in prs]
+    prs.sort(key=lambda p: p["created"], reverse=True)
+    repos = Counter(p["repo"] for p in prs if p["state"] == "merged")
     g = api("https://api.github.com/graphql", {"query": "query($u:String!){user(login:$u){contributionsCollection"
                                                "{contributionCalendar{totalContributions}}}}", "variables": {"u": USER}})
     total = g["data"]["user"]["contributionsCollection"]["contributionCalendar"]["totalContributions"]
-    return repos, total
+    return repos, total, prs
 
 
 def stats(t, repos, total):
@@ -103,13 +113,16 @@ def chart(t, repos):
 def main():
     dest = sys.argv[1]
     os.makedirs(dest, exist_ok=True)
-    repos, total = fetch()
+    repos, total, prs = fetch()
     if not repos:
         raise SystemExit("no merged PRs returned, keeping the old images")
     for name, t in THEMES.items():
         for key, data in ((f"stats-{name}.svg", stats(t, repos, total)), (f"oss-{name}.svg", chart(t, repos))):
             with open(os.path.join(dest, key), "w", encoding="utf-8") as f:
                 f.write(data)
+    with open(os.path.join(dest, "prs.json"), "w", encoding="utf-8") as f:
+        json.dump(prs, f, indent=2)
+        f.write("\n")
     print(dict(repos), total)
 
 
