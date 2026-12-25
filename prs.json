@@ -1,0 +1,202 @@
+[
+  {
+    "repo": "StingraySoftware/stingray",
+    "number": 1145,
+    "title": "Fix the errors on log10 power colors",
+    "state": "open",
+    "created": "2026-12-24T03:38:14Z",
+    "merged": null
+  },
+  {
+    "repo": "stdlib-js/stdlib",
+    "number": 17862,
+    "title": "refactor: use `constants/float64/nan` in `stats/base/dists/weibull/kurtosis`",
+    "state": "open",
+    "created": "2026-12-23T17:23:16Z",
+    "merged": null
+  },
+  {
+    "repo": "stdlib-js/stdlib",
+    "number": 17860,
+    "title": "refactor: use `constants/float64/nan` in `stats/base/dists/weibull/skewness`",
+    "state": "open",
+    "created": "2026-12-23T16:38:17Z",
+    "merged": null
+  },
+  {
+    "repo": "stdlib-js/stdlib",
+    "number": 17848,
+    "title": "refactor: use `constants/float64/nan` in `stats/base/dists/weibull/stdev`",
+    "state": "open",
+    "created": "2026-12-23T15:53:10Z",
+    "merged": null
+  },
+  {
+    "repo": "stdlib-js/stdlib",
+    "number": 17797,
+    "title": "refactor: use `constants/float64/nan` in `stats/base/dists/beta/kurtosis`",
+    "state": "merged",
+    "created": "2026-12-22T12:53:20Z",
+    "merged": "2026-12-22T23:51:46Z"
+  },
+  {
+    "repo": "stdlib-js/stdlib",
+    "number": 17795,
+    "title": "refactor: use `constants/float64/nan` in `stats/base/dists/beta/skewness`",
+    "state": "merged",
+    "created": "2026-12-22T12:08:14Z",
+    "merged": "2026-12-22T23:52:38Z"
+  },
+  {
+    "repo": "stdlib-js/stdlib",
+    "number": 17793,
+    "title": "refactor: use `constants/float64/nan` in `stats/base/dists/beta/stdev`",
+    "state": "merged",
+    "created": "2026-12-22T11:20:09Z",
+    "merged": "2026-12-22T23:54:08Z"
+  },
+  {
+    "repo": "radis/radis",
+    "number": 1100,
+    "title": "Include index 0 in `last_nonnan_index`",
+    "state": "open",
+    "created": "2026-12-21T13:23:49Z",
+    "merged": null
+  },
+  {
+    "repo": "stdlib-js/stdlib",
+    "number": 17748,
+    "title": "refactor: use `constants/float64/nan` in `stats/base/dists/beta/variance`",
+    "state": "merged",
+    "created": "2026-12-20T18:34:18Z",
+    "merged": "2026-12-22T10:16:19Z"
+  },
+  {
+    "repo": "pybamm-team/PyBaMM",
+    "number": 6317,
+    "title": "Evaluate comparisons to floats so they can be negated",
+    "state": "open",
+    "created": "2026-12-20T05:01:32Z",
+    "merged": null
+  },
+  {
+    "repo": "pvlib/pvlib-python",
+    "number": 3044,
+    "title": "Add tests for uncovered input-validation errors in singlediode and solarposition",
+    "state": "closed",
+    "created": "2026-12-19T10:41:17Z",
+    "merged": null
+  },
+  {
+    "repo": "radis/radis",
+    "number": 1087,
+    "title": "Derive the CGS constants from the SI ones",
+    "state": "merged",
+    "created": "2026-12-19T10:23:46Z",
+    "merged": "2026-12-21T12:51:47Z"
+  },
+  {
+    "repo": "aeon-toolkit/aeon",
+    "number": 4196,
+    "title": "[BUG] Accept non-contiguous 1D arrays in elastic distances",
+    "state": "merged",
+    "created": "2026-12-19T06:38:46Z",
+    "merged": "2026-12-23T20:31:25Z"
+  },
+  {
+    "repo": "qutip/qutip",
+    "number": 3189,
+    "title": "Raise TypeError for tensor([]) and super_tensor() without operands",
+    "state": "open",
+    "created": "2026-12-17T22:24:18Z",
+    "merged": null
+  },
+  {
+    "repo": "StingraySoftware/stingray",
+    "number": 1092,
+    "title": "Return a copy from fill_bad_time_intervals when no gap can be filled",
+    "state": "merged",
+    "created": "2026-12-17T21:03:10Z",
+    "merged": "2026-12-22T12:52:12Z"
+  },
+  {
+    "repo": "pvlib/pvlib-python",
+    "number": 3038,
+    "title": "Test unknown method, invalid how and naive times errors in singlediode and solarposition",
+    "state": "closed",
+    "created": "2026-12-17T19:48:39Z",
+    "merged": null
+  },
+  {
+    "repo": "MDAnalysis/mdanalysis",
+    "number": 5616,
+    "title": "TST: test MOL2Parser and DMSParser error paths (part of #597)",
+    "state": "open",
+    "created": "2026-12-17T19:07:39Z",
+    "merged": null
+  },
+  {
+    "repo": "StingraySoftware/stingray",
+    "number": 1089,
+    "title": "Accept GTIs given as a list in Multitaper and single spectra",
+    "state": "merged",
+    "created": "2026-12-17T17:52:15Z",
+    "merged": "2026-12-22T12:50:57Z"
+  },
+  {
+    "repo": "qutip/qutip",
+    "number": 3179,
+    "title": "Fix WienerFeedback giving a new value on each call at the same t",
+    "state": "closed",
+    "created": "2026-12-16T13:23:28Z",
+    "merged": null
+  },
+  {
+    "repo": "fortran-lang/stdlib",
+    "number": 1272,
+    "title": "fix(median): ignore NaN values that the mask leaves out",
+    "state": "open",
+    "created": "2026-12-16T12:38:05Z",
+    "merged": null
+  },
+  {
+    "repo": "fortran-lang/fpm",
+    "number": 1453,
+    "title": "fix: keep a dependency's preprocess table in the cache",
+    "state": "merged",
+    "created": "2026-12-16T11:08:07Z",
+    "merged": "2026-12-25T08:52:18Z"
+  },
+  {
+    "repo": "cytoscape/cytoscape.js",
+    "number": 3628,
+    "title": "Round rgb() channels and keep fractional hsl() hues",
+    "state": "open",
+    "created": "2026-12-16T09:34:27Z",
+    "merged": null
+  },
+  {
+    "repo": "pwndbg/pwndbg",
+    "number": 4361,
+    "title": "Do not deliver a pending signal while running injected shellcode",
+    "state": "open",
+    "created": "2026-12-15T09:47:42Z",
+    "merged": null
+  },
+  {
+    "repo": "qutip/qutip",
+    "number": 3172,
+    "title": "Fix destroy and create for a one-level space",
+    "state": "open",
+    "created": "2026-12-15T09:47:39Z",
+    "merged": null
+  },
+  {
+    "repo": "StingraySoftware/stingray",
+    "number": 1081,
+    "title": "Allow estimate_segment_size with only min_counts",
+    "state": "merged",
+    "created": "2026-12-15T09:47:36Z",
+    "merged": "2026-12-22T13:06:58Z"
+  }
+]
