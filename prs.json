@@ -1,11 +1,19 @@
 [
   {
+    "repo": "fortran-lang/fpm",
+    "number": 1480,
+    "title": "feat: support pre-release versions and build metadata",
+    "state": "open",
+    "created": "2026-12-26T05:38:14Z",
+    "merged": null
+  },
+  {
     "repo": "StingraySoftware/stingray",
     "number": 1145,
     "title": "Fix the errors on log10 power colors",
-    "state": "open",
+    "state": "merged",
     "created": "2026-12-24T03:38:14Z",
-    "merged": null
+    "merged": "2026-12-25T21:30:35Z"
   },
   {
     "repo": "stdlib-js/stdlib",
