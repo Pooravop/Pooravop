@@ -1,5 +1,13 @@
 [
   {
+    "repo": "aeon-toolkit/aeon",
+    "number": 4245,
+    "title": "[BUG] Validate that TWE and ADTW penalties are non-negative",
+    "state": "merged",
+    "created": "2026-12-26T17:08:20Z",
+    "merged": "2026-12-26T19:15:55Z"
+  },
+  {
     "repo": "pybamm-team/PyBaMM",
     "number": 6343,
     "title": "Divide by the tortuosity factor in the transport efficiency options",
