@@ -1,5 +1,13 @@
 [
   {
+    "repo": "pybamm-team/PyBaMM",
+    "number": 6343,
+    "title": "Divide by the tortuosity factor in the transport efficiency options",
+    "state": "open",
+    "created": "2026-12-26T07:33:59Z",
+    "merged": null
+  },
+  {
     "repo": "fortran-lang/fpm",
     "number": 1480,
     "title": "feat: support pre-release versions and build metadata",
