@@ -1,6 +1,22 @@
 [
   {
     "repo": "aeon-toolkit/aeon",
+    "number": 4252,
+    "title": "[BUG] Update the candidate cases after each swap in PAM k-medoids",
+    "state": "open",
+    "created": "2026-12-27T04:23:19Z",
+    "merged": null
+  },
+  {
+    "repo": "aeon-toolkit/aeon",
+    "number": 4249,
+    "title": "[BUG] Use the weighted cost with all distance parameters in barycentre averaging",
+    "state": "open",
+    "created": "2026-12-27T03:38:20Z",
+    "merged": null
+  },
+  {
+    "repo": "aeon-toolkit/aeon",
     "number": 4245,
     "title": "[BUG] Validate that TWE and ADTW penalties are non-negative",
     "state": "merged",
