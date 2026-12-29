@@ -1,5 +1,61 @@
 [
   {
+    "repo": "stdlib-js/stdlib",
+    "number": 18028,
+    "title": "refactor: use `constants/float64/nan` in `stats/base/dists/weibull/variance`",
+    "state": "open",
+    "created": "2026-12-29T14:53:15Z",
+    "merged": null
+  },
+  {
+    "repo": "stdlib-js/stdlib",
+    "number": 18023,
+    "title": "refactor: use `constants/float64/nan` in `stats/base/dists/weibull/mgf`",
+    "state": "open",
+    "created": "2026-12-29T14:08:12Z",
+    "merged": null
+  },
+  {
+    "repo": "StingraySoftware/stingray",
+    "number": 1226,
+    "title": "Fill the gaps of integer light curves with the true mean in accelsearch",
+    "state": "merged",
+    "created": "2026-12-29T13:23:07Z",
+    "merged": "2026-12-29T14:18:26Z"
+  },
+  {
+    "repo": "stdlib-js/stdlib",
+    "number": 18015,
+    "title": "refactor: use `constants/float64/nan` in `stats/base/dists/weibull/median`",
+    "state": "merged",
+    "created": "2026-12-29T11:23:15Z",
+    "merged": "2026-12-29T11:42:29Z"
+  },
+  {
+    "repo": "stdlib-js/stdlib",
+    "number": 18007,
+    "title": "refactor: use `constants/float64/nan` in `stats/base/dists/weibull/mode`",
+    "state": "merged",
+    "created": "2026-12-29T10:38:15Z",
+    "merged": "2026-12-29T11:05:21Z"
+  },
+  {
+    "repo": "stdlib-js/stdlib",
+    "number": 18006,
+    "title": "refactor: use `constants/float64/nan` in `stats/base/dists/weibull/entropy`",
+    "state": "merged",
+    "created": "2026-12-29T09:53:16Z",
+    "merged": "2026-12-29T10:55:44Z"
+  },
+  {
+    "repo": "StingraySoftware/stingray",
+    "number": 1224,
+    "title": "Avoid false detections close to zero frequency in accelsearch",
+    "state": "merged",
+    "created": "2026-12-29T08:23:09Z",
+    "merged": "2026-12-29T09:40:00Z"
+  },
+  {
     "repo": "aeon-toolkit/aeon",
     "number": 4252,
     "title": "[BUG] Update the candidate cases after each swap in PAM k-medoids",
@@ -27,9 +83,9 @@
     "repo": "pybamm-team/PyBaMM",
     "number": 6343,
     "title": "Divide by the tortuosity factor in the transport efficiency options",
-    "state": "open",
+    "state": "merged",
     "created": "2026-12-26T07:33:59Z",
-    "merged": null
+    "merged": "2026-12-29T14:20:18Z"
   },
   {
     "repo": "fortran-lang/fpm",
@@ -51,25 +107,25 @@
     "repo": "stdlib-js/stdlib",
     "number": 17862,
     "title": "refactor: use `constants/float64/nan` in `stats/base/dists/weibull/kurtosis`",
-    "state": "open",
+    "state": "merged",
     "created": "2026-12-23T17:23:16Z",
-    "merged": null
+    "merged": "2026-12-29T09:46:13Z"
   },
   {
     "repo": "stdlib-js/stdlib",
     "number": 17860,
     "title": "refactor: use `constants/float64/nan` in `stats/base/dists/weibull/skewness`",
-    "state": "open",
+    "state": "merged",
     "created": "2026-12-23T16:38:17Z",
-    "merged": null
+    "merged": "2026-12-29T09:45:28Z"
   },
   {
     "repo": "stdlib-js/stdlib",
     "number": 17848,
     "title": "refactor: use `constants/float64/nan` in `stats/base/dists/weibull/stdev`",
-    "state": "open",
+    "state": "merged",
     "created": "2026-12-23T15:53:10Z",
-    "merged": null
+    "merged": "2026-12-29T09:42:05Z"
   },
   {
     "repo": "stdlib-js/stdlib",
