@@ -1,19 +1,59 @@
 [
   {
+    "repo": "apache/commons-statistics",
+    "number": 162,
+    "title": "Fix the log-uniform distribution moments on a narrow range",
+    "state": "merged",
+    "created": "2026-12-30T10:53:17Z",
+    "merged": "2026-12-30T17:24:08Z"
+  },
+  {
+    "repo": "apache/commons-numbers",
+    "number": 239,
+    "title": "Fix Slerp accuracy and extrapolation for small angles",
+    "state": "merged",
+    "created": "2026-12-30T10:08:20Z",
+    "merged": "2026-12-30T17:35:37Z"
+  },
+  {
+    "repo": "apache/commons-statistics",
+    "number": 161,
+    "title": "Fix overflow of the Nakagami distribution density",
+    "state": "merged",
+    "created": "2026-12-30T09:23:30Z",
+    "merged": "2026-12-30T17:14:27Z"
+  },
+  {
+    "repo": "stdlib-js/stdlib",
+    "number": 18048,
+    "title": "fix: correct two-sided statistic for a single observation in `stats/kstest`",
+    "state": "open",
+    "created": "2026-12-30T08:23:18Z",
+    "merged": null
+  },
+  {
+    "repo": "fortran-lang/fpm",
+    "number": 1495,
+    "title": "fix: search the include directories for headers when scanning cpp macros",
+    "state": "open",
+    "created": "2026-12-30T07:38:14Z",
+    "merged": null
+  },
+  {
     "repo": "stdlib-js/stdlib",
     "number": 18028,
     "title": "refactor: use `constants/float64/nan` in `stats/base/dists/weibull/variance`",
-    "state": "open",
+    "state": "merged",
     "created": "2026-12-29T14:53:15Z",
-    "merged": null
+    "merged": "2026-12-30T08:12:57Z"
   },
   {
     "repo": "stdlib-js/stdlib",
     "number": 18023,
     "title": "refactor: use `constants/float64/nan` in `stats/base/dists/weibull/mgf`",
-    "state": "open",
+    "state": "merged",
     "created": "2026-12-29T14:08:12Z",
-    "merged": null
+    "merged": "2026-12-30T08:10:17Z"
   },
   {
     "repo": "StingraySoftware/stingray",
