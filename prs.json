@@ -1,27 +1,91 @@
 [
   {
+    "repo": "apache/commons-statistics",
+    "number": 167,
+    "title": "Fix the moments of a truncated normal distribution on a narrow range",
+    "state": "open",
+    "created": "2026-12-31T17:23:17Z",
+    "merged": null
+  },
+  {
+    "repo": "apache/commons-statistics",
+    "number": 166,
+    "title": "Fix small probabilities of the triangular distribution",
+    "state": "merged",
+    "created": "2026-12-31T16:35:44Z",
+    "merged": "2026-12-31T17:34:50Z"
+  },
+  {
+    "repo": "apache/commons-math",
+    "number": 372,
+    "title": "Fix VectorialCovariance when the mean is large",
+    "state": "open",
+    "created": "2026-12-31T14:08:39Z",
+    "merged": null
+  },
+  {
+    "repo": "apache/commons-statistics",
+    "number": 165,
+    "title": "Fix the triangular distribution variance on a narrow range",
+    "state": "merged",
+    "created": "2026-12-31T13:23:18Z",
+    "merged": "2026-12-31T16:24:22Z"
+  },
+  {
+    "repo": "StingraySoftware/stingray",
+    "number": 1257,
+    "title": "Use the right energies in TransferFunction.time_response",
+    "state": "merged",
+    "created": "2026-12-31T11:53:11Z",
+    "merged": "2026-12-31T18:20:34Z"
+  },
+  {
+    "repo": "apache/commons-statistics",
+    "number": 164,
+    "title": "Fix cancellation in the folded normal distribution variance",
+    "state": "merged",
+    "created": "2026-12-31T10:08:17Z",
+    "merged": "2026-12-31T16:26:15Z"
+  },
+  {
+    "repo": "stdlib-js/stdlib",
+    "number": 18102,
+    "title": "refactor: use `constants/float64/nan` in `stats/base/dists/beta/mgf`",
+    "state": "merged",
+    "created": "2026-12-31T09:23:13Z",
+    "merged": "2026-12-31T09:31:51Z"
+  },
+  {
+    "repo": "StingraySoftware/stingray",
+    "number": 1256,
+    "title": "Fix the QPO waveform being mirrored in time",
+    "state": "merged",
+    "created": "2026-12-31T07:08:18Z",
+    "merged": "2026-12-31T11:43:05Z"
+  },
+  {
     "repo": "stdlib-js/stdlib",
     "number": 18097,
     "title": "refactor: use `constants/float64/nan` in `stats/base/dists/beta/cdf`",
-    "state": "open",
+    "state": "merged",
     "created": "2026-12-31T06:23:10Z",
-    "merged": null
+    "merged": "2026-12-31T09:09:38Z"
   },
   {
     "repo": "stdlib-js/stdlib",
     "number": 18096,
     "title": "refactor: use `constants/float64/nan` in `stats/base/dists/weibull/cdf`",
-    "state": "open",
+    "state": "merged",
     "created": "2026-12-31T05:38:15Z",
-    "merged": null
+    "merged": "2026-12-31T09:10:18Z"
   },
   {
     "repo": "apache/commons-statistics",
     "number": 163,
     "title": "Fix the folded normal distribution CDF in the lower tail",
-    "state": "open",
+    "state": "merged",
     "created": "2026-12-31T04:55:49Z",
-    "merged": null
+    "merged": "2026-12-31T08:58:58Z"
   },
   {
     "repo": "apache/commons-statistics",
