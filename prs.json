@@ -1,5 +1,29 @@
 [
   {
+    "repo": "stdlib-js/stdlib",
+    "number": 18097,
+    "title": "refactor: use `constants/float64/nan` in `stats/base/dists/beta/cdf`",
+    "state": "open",
+    "created": "2026-12-31T06:23:10Z",
+    "merged": null
+  },
+  {
+    "repo": "stdlib-js/stdlib",
+    "number": 18096,
+    "title": "refactor: use `constants/float64/nan` in `stats/base/dists/weibull/cdf`",
+    "state": "open",
+    "created": "2026-12-31T05:38:15Z",
+    "merged": null
+  },
+  {
+    "repo": "apache/commons-statistics",
+    "number": 163,
+    "title": "Fix the folded normal distribution CDF in the lower tail",
+    "state": "open",
+    "created": "2026-12-31T04:55:49Z",
+    "merged": null
+  },
+  {
     "repo": "apache/commons-statistics",
     "number": 162,
     "title": "Fix the log-uniform distribution moments on a narrow range",
