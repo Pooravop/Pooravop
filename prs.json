@@ -1,5 +1,85 @@
 [
   {
+    "repo": "stdlib-js/stdlib",
+    "number": 18172,
+    "title": "fix: support an empty ending in `string/truncate`",
+    "state": "open",
+    "created": "2027-01-01T17:08:22Z",
+    "merged": null
+  },
+  {
+    "repo": "apache/commons-statistics",
+    "number": 170,
+    "title": "Fix the T distribution for large values",
+    "state": "open",
+    "created": "2027-01-01T16:08:23Z",
+    "merged": null
+  },
+  {
+    "repo": "apache/commons-math",
+    "number": 379,
+    "title": "Fix overflow of the maximum iterations in MiniBatchKMeansClusterer",
+    "state": "merged",
+    "created": "2027-01-01T15:23:20Z",
+    "merged": "2027-01-01T17:44:28Z"
+  },
+  {
+    "repo": "apache/commons-math",
+    "number": 378,
+    "title": "Fix exceptions in ElkanKMeansPlusPlusClusterer",
+    "state": "open",
+    "created": "2027-01-01T14:38:16Z",
+    "merged": null
+  },
+  {
+    "repo": "apache/commons-math",
+    "number": 377,
+    "title": "Keep points with the same coordinates in DBSCAN clusters",
+    "state": "merged",
+    "created": "2027-01-01T13:53:18Z",
+    "merged": "2027-01-01T14:58:00Z"
+  },
+  {
+    "repo": "apache/commons-numbers",
+    "number": 245,
+    "title": "Fix the error function difference of close values",
+    "state": "merged",
+    "created": "2027-01-01T13:08:19Z",
+    "merged": "2027-01-01T13:56:10Z"
+  },
+  {
+    "repo": "apache/commons-numbers",
+    "number": 244,
+    "title": "Fix digamma next to the poles at negative integers",
+    "state": "merged",
+    "created": "2027-01-01T12:23:19Z",
+    "merged": "2027-01-01T14:01:05Z"
+  },
+  {
+    "repo": "apache/commons-math",
+    "number": 376,
+    "title": "Fix random failures of the cosine and sine transform tests",
+    "state": "merged",
+    "created": "2027-01-01T11:44:12Z",
+    "merged": "2027-01-01T14:00:48Z"
+  },
+  {
+    "repo": "apache/commons-math",
+    "number": 375,
+    "title": "Fix Dfp floor and ceil for small magnitudes",
+    "state": "merged",
+    "created": "2027-01-01T10:53:23Z",
+    "merged": "2027-01-01T13:05:09Z"
+  },
+  {
+    "repo": "apache/commons-math",
+    "number": 374,
+    "title": "Fix CMAESOptimizer ignoring the input sigma of each coordinate",
+    "state": "merged",
+    "created": "2027-01-01T10:08:26Z",
+    "merged": "2027-01-01T11:15:32Z"
+  },
+  {
     "repo": "StingraySoftware/stingray",
     "number": 1266,
     "title": "Count only the events inside the GTIs in CountSpectrum",
@@ -19,17 +99,17 @@
     "repo": "apache/commons-math",
     "number": 373,
     "title": "Fix LoessInterpolator for large abscissae",
-    "state": "open",
+    "state": "merged",
     "created": "2027-01-01T03:38:19Z",
-    "merged": null
+    "merged": "2027-01-01T10:07:49Z"
   },
   {
     "repo": "apache/commons-statistics",
     "number": 167,
     "title": "Fix the moments of a truncated normal distribution on a narrow range",
-    "state": "open",
+    "state": "merged",
     "created": "2026-12-31T17:23:17Z",
-    "merged": null
+    "merged": "2027-01-01T13:46:34Z"
   },
   {
     "repo": "apache/commons-statistics",
@@ -43,9 +123,9 @@
     "repo": "apache/commons-math",
     "number": 372,
     "title": "Fix VectorialCovariance when the mean is large",
-    "state": "open",
+    "state": "merged",
     "created": "2026-12-31T14:08:39Z",
-    "merged": null
+    "merged": "2027-01-01T10:14:38Z"
   },
   {
     "repo": "apache/commons-statistics",
