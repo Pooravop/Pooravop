@@ -1,5 +1,29 @@
 [
   {
+    "repo": "StingraySoftware/stingray",
+    "number": 1266,
+    "title": "Count only the events inside the GTIs in CountSpectrum",
+    "state": "open",
+    "created": "2027-01-01T05:08:18Z",
+    "merged": null
+  },
+  {
+    "repo": "radis/radis",
+    "number": 1135,
+    "title": "Fix the weights of S I levels from NIST, and read energies with letters",
+    "state": "open",
+    "created": "2027-01-01T04:23:22Z",
+    "merged": null
+  },
+  {
+    "repo": "apache/commons-math",
+    "number": 373,
+    "title": "Fix LoessInterpolator for large abscissae",
+    "state": "open",
+    "created": "2027-01-01T03:38:19Z",
+    "merged": null
+  },
+  {
     "repo": "apache/commons-statistics",
     "number": 167,
     "title": "Fix the moments of a truncated normal distribution on a narrow range",
