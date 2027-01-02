@@ -1,5 +1,21 @@
 [
   {
+    "repo": "StingraySoftware/stingray",
+    "number": 1271,
+    "title": "Keep the last bin in EventList.to_binned_timeseries",
+    "state": "open",
+    "created": "2027-01-02T04:23:16Z",
+    "merged": null
+  },
+  {
+    "repo": "apache/commons-math",
+    "number": 382,
+    "title": "Fix PolynomialCurveFitter for observations with large values",
+    "state": "open",
+    "created": "2027-01-02T03:38:18Z",
+    "merged": null
+  },
+  {
     "repo": "stdlib-js/stdlib",
     "number": 18172,
     "title": "fix: support an empty ending in `string/truncate`",
@@ -83,9 +99,9 @@
     "repo": "StingraySoftware/stingray",
     "number": 1266,
     "title": "Count only the events inside the GTIs in CountSpectrum",
-    "state": "open",
+    "state": "merged",
     "created": "2027-01-01T05:08:18Z",
-    "merged": null
+    "merged": "2027-01-01T21:42:37Z"
   },
   {
     "repo": "radis/radis",
