@@ -1,19 +1,43 @@
 [
   {
+    "repo": "apache/commons-math",
+    "number": 385,
+    "title": "Fix rootN for negative values",
+    "state": "open",
+    "created": "2027-01-02T16:08:22Z",
+    "merged": null
+  },
+  {
+    "repo": "apache/commons-math",
+    "number": 384,
+    "title": "Fix AccurateMath.log10 for values just below one",
+    "state": "open",
+    "created": "2027-01-02T15:23:20Z",
+    "merged": null
+  },
+  {
+    "repo": "apache/commons-math",
+    "number": 383,
+    "title": "Fix EigenDecomposition for unsymmetric matrices with small entries",
+    "state": "merged",
+    "created": "2027-01-02T10:08:18Z",
+    "merged": "2027-01-02T16:01:31Z"
+  },
+  {
     "repo": "StingraySoftware/stingray",
     "number": 1271,
     "title": "Keep the last bin in EventList.to_binned_timeseries",
-    "state": "open",
+    "state": "merged",
     "created": "2027-01-02T04:23:16Z",
-    "merged": null
+    "merged": "2027-01-02T14:43:59Z"
   },
   {
     "repo": "apache/commons-math",
     "number": 382,
     "title": "Fix PolynomialCurveFitter for observations with large values",
-    "state": "open",
+    "state": "merged",
     "created": "2027-01-02T03:38:18Z",
-    "merged": null
+    "merged": "2027-01-02T09:59:04Z"
   },
   {
     "repo": "stdlib-js/stdlib",
@@ -43,9 +67,9 @@
     "repo": "apache/commons-math",
     "number": 378,
     "title": "Fix exceptions in ElkanKMeansPlusPlusClusterer",
-    "state": "open",
+    "state": "merged",
     "created": "2027-01-01T14:38:16Z",
-    "merged": null
+    "merged": "2027-01-02T15:13:15Z"
   },
   {
     "repo": "apache/commons-math",
